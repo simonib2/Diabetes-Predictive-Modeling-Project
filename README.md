@@ -10,18 +10,28 @@ CDC's 2015 Behavioral Risk Factor Surveillance System (BRFSS) survey
 **Variable types:** most predictors are binary (e.g. HighBP, HighChol, Smoker). GenHlth, Age, Education and Income are ordinal. BMI, MentHlth and PhysHlth are numeric.  
 
 ## Repository Contents
+### Documents
 | File | Description |  
 | :--- | :--- |
-| `ChiSquareTest.pdf` | type here |
-| `Diabetes_Nonlinear_classification.ipynb` | type here |
-| `Diabetes_linear_classification.ipynb` | type here |
-| `Diabetes_linear_classification2023.ipynb` | type here |
-| `README.md` | type here |
-| `diabetes_2015_2023_shared_features.csv` | type here |
+| `CMDA Project Milestone.pdf` | Milestone report (draft of the methodology and results sections). |
+| `CMDA_Final_Project_Proposal.pdf` | Original project proposal. |
+| `ChiSquareTest.pdf` | Chi-square test and Cramér's V work |
+| `Diabetes Final Paper.pdf` | Written report: introduction, related literature, methodology, results, conclusion and future work. |
+| `Diabetes Final Presentation.pdf` | Slides for the final presentation. |
+### Notebooks
+| File | Description |  
+| :--- | :--- |
+| `Diabetes_Nonlinear_classification.ipynb` | XGBoost model on the 2015 data (our final model). |
+| `Diabetes_linear_classification.ipynb` | Linear SVC model on the 2015 data. |
+| `Diabetes_linear_classification2023.ipynb` | Linear SVC model on the 2023 data. |
 | `diabetes_analysis.ipynb` | Data exploration and visualizations (graphs, tables) |
-| `diabetes_binary_5050split_health_indicators_BRFSS2015.csv` | type here |
-| `diabetes_binary_5050split_health_indicators_BRFSS2023.csv` | type here |
-| `models_2015_2023.ipynb` | type here |
+| `models_2015_2023.ipynb` | Models trained and tested on the combined 2015 and 2023 data, using only the shared indicators. |
+### Data
+| File | Description |  
+| :--- | :--- |
+| `diabetes_binary_5050split_health_indicators_BRFSS2015.csv` | 2015 BRFSS data, balanced 50/50. Used for the main analysis and final models. |
+| `diabetes_binary_5050split_health_indicators_BRFSS2023.csv` | 2023 BRFSS data, balanced 50/50. |
+| `diabetes_2015_2023_shared_features.csv` | 2015 and 2023 rows combined, keeping only the indicators both years share. |
 
 ## Usage
 1. Install requirements  
